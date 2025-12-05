@@ -1,49 +1,40 @@
-import React from "react";
-
+import profileImg from "../assets/manimegalai s.jpg"; 
 export default function About() {
   return (
-    <section id="about" className="py-20 px-6 bg-white text-black">
+    <section
+      id="about"
+      className="py-20 px-6 bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] text-white"
+    >
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-        {/* LEFT — Contact Card */}
+        {/* LEFT — Profile Image */}
         <div className="flex justify-center">
-          <div className="bg-gray-100 p-6 rounded-2xl border border-gray-300 shadow text-center">
-            <h2 className="text-2xl font-semibold mb-2">K. Venkatesh Kumar</h2>
-            <p className="text-sm text-gray-700">Frontend Developer</p>
-
-            <div className="mt-4 text-sm text-gray-700">
-              <p>📍 Anthiyur, Tamil Nadu, India</p>
-              <p>📞 +91 95008 73866</p>
-              <p>
-                ✉️{" "}
-                <a
-                  className="text-blue-600 underline"
-                  href="mailto:venkateshkumar0403@gmail.com"
-                >
-                  venkateshkumar0403@gmail.com
-                </a>
-              </p>
-            </div>
+          <div className="bg-white/10 backdrop-blur-lg p-4 rounded-2xl border border-white/20 shadow-xl">
+            <img
+              src={profileImg}
+              alt="Profile"
+              className="w-64 h-64 object-cover rounded-2xl shadow-lg"
+            />
           </div>
         </div>
 
         {/* RIGHT — About Text */}
         <div>
-          <h2 className="text-4xl font-bold mb-6">Professional Summary</h2>
+          <h2 className="text-4xl font-bold mb-6">About Me</h2>
 
-          <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Motivated and detail-oriented frontend developer with a strong
-            foundation in HTML, CSS, JavaScript, React, and modern UI
-            frameworks. Skilled at building responsive, user-friendly web
-            interfaces and interactive layouts. Passionate about clean design,
-            reusability, and continuously learning the latest web technologies.
+          <p className="text-lg text-gray-200 leading-relaxed mb-6">
+            Hello! I'm{" "}
+            <span className="font-semibold text-purple-300">Manimegalai</span>,
+            a passionate developer who enjoys building modern, responsive, and
+            engaging web applications. I love bringing ideas to life through
+            clean design and functional code.
           </p>
 
-          <p className="text-lg text-gray-600 leading-relaxed">
-            I focus on accessibility, performance, and maintainable
-            component-driven UI. I enjoy converting design ideas into
-            pixel-perfect, responsive interfaces and building reusable UI
-            components.
+          <p className="text-lg text-gray-300 leading-relaxed mb-6">
+            I specialize in React, UI/UX design, and front-end
+            development. I enjoy exploring new technologies and continuously
+            improving my skillset by working on exciting projects.
           </p>
+
         </div>
       </div>
     </section>
